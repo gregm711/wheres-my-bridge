@@ -1,0 +1,1331 @@
+{
+ "flags": {
+  "al": {
+   "file": "/art/flags/al.png",
+   "title": "Flag of Alabama.svg",
+   "author": "Steve Hall",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Alabama.svg",
+   "color": "#c11534"
+  },
+  "ak": {
+   "file": "/art/flags/ak.png",
+   "title": "Flag of Alaska.svg",
+   "author": "Benny Benson",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Alaska.svg",
+   "color": "#244cb2"
+  },
+  "az": {
+   "file": "/art/flags/az.png",
+   "title": "Flag of Arizona.svg",
+   "author": "Original: Unknown author Vector: Madden",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Arizona.svg",
+   "color": "#1552c1"
+  },
+  "ar": {
+   "file": "/art/flags/ar.png",
+   "title": "Flag of Arkansas.svg",
+   "author": null,
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Arkansas.svg",
+   "color": "#c11539"
+  },
+  "ca": {
+   "file": "/art/flags/ca.png",
+   "title": "Flag of California.svg",
+   "author": "Original: Donald Graeme Kelley Vectorization: Devin Cook",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_California.svg",
+   "color": "#c11538"
+  },
+  "co": {
+   "file": "/art/flags/co.png",
+   "title": "Flag of Colorado.svg",
+   "author": "Original: Andrew Carlyle Carson Vector: Fleminra",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Colorado.svg",
+   "color": "#1551c1"
+  },
+  "ct": {
+   "file": "/art/flags/ct.png",
+   "title": "Flag of Connecticut.svg",
+   "author": "Jean-Pierre Demailly, xrmap authors, Commons users (SVG)",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Connecticut.svg",
+   "color": "#1545c1"
+  },
+  "de": {
+   "file": "/art/flags/de.png",
+   "title": "Flag of Delaware.svg",
+   "author": "xrmap flag collection",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Delaware.svg",
+   "color": "#4eaebc"
+  },
+  "dc": {
+   "file": "/art/flags/dc.png",
+   "title": "Flag of the District of Columbia.svg",
+   "author": "(of code) cs:User:-xfi-",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Washington,_D.C.svg",
+   "color": "#e6223f"
+  },
+  "fl": {
+   "file": "/art/flags/fl.png",
+   "title": "Flag of Florida.svg",
+   "author": "Template:Brendon Tiana",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Florida.svg",
+   "color": "#c11524"
+  },
+  "ga": {
+   "file": "/art/flags/ga.png",
+   "title": "Flag of Georgia (U.S. state).svg",
+   "author": null,
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_State_of_Georgia.svg",
+   "color": "#c11539"
+  },
+  "hi": {
+   "file": "/art/flags/hi.png",
+   "title": "Flag of Hawaii.svg",
+   "author": "Dbenbenn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Hawaii.svg",
+   "color": "#cb1c39"
+  },
+  "id": {
+   "file": "/art/flags/id.png",
+   "title": "Flag of Idaho.svg",
+   "author": "Paul B. Evans, based on a work by the Adjutant General of Idaho and Emma Edwards Green",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Idaho.svg",
+   "color": "#1565c1"
+  },
+  "il": {
+   "file": "/art/flags/il.png",
+   "title": "Flag of Illinois.svg",
+   "author": "Denelson83",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Illinois.svg",
+   "color": "#9b6f3b"
+  },
+  "in": {
+   "file": "/art/flags/in.png",
+   "title": "Flag of Indiana.svg",
+   "author": "The Indiana state flag was designed by Paul Hadley in 1917. This SVG file was made by Zscout370 with some modifications ",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Indiana.svg",
+   "color": "#1530c1"
+  },
+  "ia": {
+   "file": "/art/flags/ia.png",
+   "title": "Flag of Iowa.svg",
+   "author": null,
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Iowa.svg",
+   "color": "#2043b7"
+  },
+  "ks": {
+   "file": "/art/flags/ks.png",
+   "title": "Flag of Kansas.svg",
+   "author": "Xrmap",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Kansas.svg",
+   "color": "#1552c1"
+  },
+  "ky": {
+   "file": "/art/flags/ky.png",
+   "title": "Flag of Kentucky.svg",
+   "author": "Commonwealth of Kentucky",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Kentucky.svg",
+   "color": "#1615c1"
+  },
+  "la": {
+   "file": "/art/flags/la.png",
+   "title": "Flag of Louisiana.svg",
+   "author": "Curtis Vann, Jr.",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Louisiana.svg",
+   "color": "#1573c1"
+  },
+  "me": {
+   "file": "/art/flags/me.png",
+   "title": "Flag of Maine.svg",
+   "author": null,
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Maine.svg",
+   "color": "#1557c1"
+  },
+  "md": {
+   "file": "/art/flags/md.png",
+   "title": "Flag of Maryland.svg",
+   "author": "Michael Wheeler",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Maryland.svg",
+   "color": "#c49416"
+  },
+  "ma": {
+   "file": "/art/flags/ma.png",
+   "title": "Flag of Massachusetts.svg",
+   "author": "State of Massachusetts",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Massachusetts.svg",
+   "color": "#3a4f9d"
+  },
+  "mi": {
+   "file": "/art/flags/mi.png",
+   "title": "Flag of Michigan.svg",
+   "author": null,
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Michigan.svg",
+   "color": "#154dc1"
+  },
+  "mn": {
+   "file": "/art/flags/mn.png",
+   "title": "Flag of Minnesota.svg",
+   "author": "Original: Minnesota State Emblems Redesign Commission Vector: Jamie Eilat , Undertiago",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Minnesota.svg",
+   "color": "#4bc7e7"
+  },
+  "ms": {
+   "file": "/art/flags/ms.png",
+   "title": "Flag of Mississippi.svg",
+   "author": "Rocky Vaughn, Sue Anna Joe, Dominique Pugh, Clay Moss, Kara Giles, Micah Whitson and the Mississippi Department of Archi",
+   "license": "Copyrighted free use",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Mississippi.svg",
+   "color": "#c11534"
+  },
+  "mo": {
+   "file": "/art/flags/mo.png",
+   "title": "Flag of Missouri.svg",
+   "author": "Marie Watkins Oliver",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Missouri.svg",
+   "color": "#1553c1"
+  },
+  "mt": {
+   "file": "/art/flags/mt.png",
+   "title": "Flag of Montana.svg",
+   "author": "N.a",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Montana.svg",
+   "color": "#154bc1"
+  },
+  "ne": {
+   "file": "/art/flags/ne.png",
+   "title": "Flag of Nebraska.svg",
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Nebraska.svg",
+   "color": "#154bc1"
+  },
+  "nv": {
+   "file": "/art/flags/nv.png",
+   "title": "Flag of Nevada.svg",
+   "author": "Caleb Moore",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Nevada.svg",
+   "color": "#1549c1"
+  },
+  "nh": {
+   "file": "/art/flags/nh.png",
+   "title": "Flag of New Hampshire.svg",
+   "author": "Xrmap flag collection",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Hampshire.svg",
+   "color": "#154bc1"
+  },
+  "nj": {
+   "file": "/art/flags/nj.png",
+   "title": "Flag of New Jersey.svg",
+   "author": "author of xrmap, with modifications by Denelson83 and ChrisRuvolo",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Jersey.svg",
+   "color": "#d59c5d"
+  },
+  "nm": {
+   "file": "/art/flags/nm.png",
+   "title": "Flag of New Mexico.svg",
+   "author": null,
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Mexico.svg",
+   "color": "#e5c619"
+  },
+  "ny": {
+   "file": "/art/flags/ny.png",
+   "title": "Flag of New York.svg",
+   "author": "State of New York",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_New_York.svg",
+   "color": "#155bc1"
+  },
+  "nc": {
+   "file": "/art/flags/nc.png",
+   "title": "Flag of North Carolina.svg",
+   "author": null,
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Carolina.svg",
+   "color": "#c1153a"
+  },
+  "nd": {
+   "file": "/art/flags/nd.png",
+   "title": "Flag of North Dakota.svg",
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Dakota.svg",
+   "color": "#156ec1"
+  },
+  "oh": {
+   "file": "/art/flags/oh.png",
+   "title": "Flag of Ohio.svg",
+   "author": "John Eisenmann",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ohio.svg",
+   "color": "#c11539"
+  },
+  "ok": {
+   "file": "/art/flags/ok.png",
+   "title": "Flag of Oklahoma.svg",
+   "author": "xrmap",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Oklahoma.svg",
+   "color": "#1575c1"
+  },
+  "or": {
+   "file": "/art/flags/or.png",
+   "title": "Flag of Oregon.svg",
+   "author": "User:Denelson83",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Oregon.svg",
+   "color": "#1615c1"
+  },
+  "pa": {
+   "file": "/art/flags/pa.png",
+   "title": "Flag of Pennsylvania.svg",
+   "author": "Simtropolitan , Jean-Pierre Demailly (old version) permission= Insignia This image shows a flag , a coat of arms , a sea",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Pennsylvania.svg",
+   "color": "#1552c1"
+  },
+  "pr": {
+   "file": "/art/flags/pr.png",
+   "title": "Flag of Puerto Rico.svg",
+   "author": "Original: Unknown Vector: Cerejota",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Puerto_Rico.svg",
+   "color": "#d81818"
+  },
+  "ri": {
+   "file": "/art/flags/ri.png",
+   "title": "Flag of Rhode Island.svg",
+   "author": "Xrmap flag collection 2.7",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Rhode_Island.svg",
+   "color": "#ebc647"
+  },
+  "sc": {
+   "file": "/art/flags/sc.png",
+   "title": "Flag of South Carolina.svg",
+   "author": "Design by South Carolina General Assembly , SVG by Steve Hall",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Carolina.svg",
+   "color": "#155dc1"
+  },
+  "sd": {
+   "file": "/art/flags/sd.png",
+   "title": "Flag of South Dakota.svg",
+   "author": "xrmap",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Dakota.svg",
+   "color": "#158bc1"
+  },
+  "tn": {
+   "file": "/art/flags/tn.png",
+   "title": "Flag of Tennessee.svg",
+   "author": "-xfi-",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Tennessee.svg",
+   "color": "#c11515"
+  },
+  "tx": {
+   "file": "/art/flags/tx.png",
+   "title": "Flag of Texas.svg",
+   "author": "Paul B. Joiner",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Texas.svg",
+   "color": "#c11539"
+  },
+  "ut": {
+   "file": "/art/flags/ut.png",
+   "title": "Flag of Utah.svg",
+   "author": "The State of Utah",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Utah.svg",
+   "color": "#1a50bc"
+  },
+  "vt": {
+   "file": "/art/flags/vt.png",
+   "title": "Flag of Vermont.svg",
+   "author": "User:Simtropolitan Original by User:Denelson83",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Vermont.svg",
+   "color": "#156bc1"
+  },
+  "va": {
+   "file": "/art/flags/va.png",
+   "title": "Flag of Virginia.svg",
+   "author": "LadyofHats with additional editing by 痛 and Patrickneil / Charles Keck",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Virginia.svg",
+   "color": "#154bc1"
+  },
+  "wa": {
+   "file": "/art/flags/wa.png",
+   "title": "Flag of Washington.svg",
+   "author": "WA Secretary of State",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Washington.svg",
+   "color": "#15c165"
+  },
+  "wv": {
+   "file": "/art/flags/wv.png",
+   "title": "Flag of West Virginia.svg",
+   "author": "Militaryace , Denelson83",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_West_Virginia.svg",
+   "color": "#154fc1"
+  },
+  "wi": {
+   "file": "/art/flags/wi.png",
+   "title": "Flag of Wisconsin.svg",
+   "author": null,
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Wisconsin.svg",
+   "color": "#154ac1"
+  },
+  "wy": {
+   "file": "/art/flags/wy.png",
+   "title": "Flag of Wyoming.svg",
+   "author": "User:Dbenbenn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Wyoming.svg",
+   "color": "#1550c1"
+  },
+  "us": {
+   "file": "/art/flags/us.png",
+   "title": "Flag of the United States.svg",
+   "author": "Uploaded by Dbenbenn ; edited by users such as Zscout370 , Jacobolus , Indolences , and Technion .",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States.svg",
+   "color": "#b7254c"
+  },
+  "nyc": {
+   "file": "/art/flags/nyc.png",
+   "title": "Flag of New York City.svg",
+   "author": "Zscout370",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_New_York_City.svg",
+   "color": "#155ec1"
+  },
+  "sf": {
+   "file": "/art/flags/sf.png",
+   "title": "Flag of San Francisco.svg",
+   "author": "Original Author: Vector-Images.com Converted from EPS to SVG by: Oren neu dag",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_San_Francisco,_California.svg",
+   "color": "#e8c12d"
+  }
+ },
+ "teams": {
+  "army": {
+   "file": "/art/teams/army.png",
+   "title": "Emblem of the United States Department of the Army.svg",
+   "author": "United States Army Institute of Heraldry",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_States_Department_of_the_Army.svg",
+   "color": "#b5a030"
+  },
+  "navy": {
+   "file": "/art/teams/navy.png",
+   "title": "Emblem of the United States Navy.svg",
+   "author": "United States Navy",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_States_Navy.svg",
+   "color": "#175ebf"
+  },
+  "airforce": {
+   "file": "/art/teams/airforce.png",
+   "title": "Seal of the United States Department of the Air Force.svg",
+   "author": "Arthur E. DuBois, according to United States Air Force Seal [1]",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_the_Air_Force.svg",
+   "color": "#296cad"
+  },
+  "uscg": {
+   "file": "/art/teams/uscg.png",
+   "title": "Seal of the United States Coast Guard.svg",
+   "author": "U.S. Government",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Coast_Guard.svg",
+   "color": "#15aec1"
+  },
+  "cbp": {
+   "file": "/art/teams/cbp.png",
+   "title": "Seal of U.S. Customs and Border Protection.png",
+   "author": "U.S. Customs and Border Protection",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_U.S._Customs_and_Border_Protection.png",
+   "color": "#3b6c9b"
+  },
+  "state": {
+   "file": "/art/teams/state.png",
+   "title": "Seal of the United States Department of State.svg",
+   "author": "U.S. Government",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_State.svg",
+   "color": "#2677b1"
+  },
+  "gsa": {
+   "file": "/art/teams/gsa.png",
+   "title": "Seal of the General Services Administration.svg",
+   "author": "U.S. General Services Administration",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_General_Services_Administration.svg",
+   "color": "#5f6b68"
+  },
+  "nih": {
+   "file": "/art/teams/nih.png",
+   "title": "NIH 2013 logo vertical.svg",
+   "author": "Original: National Institutes of Health Vector: AntiCompositeNumber",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:NIH_2013_logo_vertical.svg",
+   "color": "#286bae"
+  },
+  "va": {
+   "file": "/art/teams/va.png",
+   "title": "Seal of the United States Department of Veterans Affairs.svg",
+   "author": "United States Department of Veterans Affairs",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._Department_of_Veterans_Affairs.svg",
+   "color": "#a36c34"
+  },
+  "treasury": {
+   "file": "/art/teams/treasury.png",
+   "title": "Seal of the United States Department of the Treasury.svg",
+   "author": "U.S. Government. The original 1780s seal is believed to have been designed by Francis Hopkinson .",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_the_Treasury.svg",
+   "color": "#2977af"
+  },
+  "defense": {
+   "file": "/art/teams/defense.png",
+   "title": "Seal of the United States Department of Defense.svg",
+   "author": "United States Department of Defense",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Defense.svg",
+   "color": "#416fac"
+  },
+  "commerce": {
+   "file": "/art/teams/commerce.png",
+   "title": "Seal of the United States Department of Commerce.svg",
+   "author": "United States Department of Commerce .",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Commerce.svg",
+   "color": "#2596ca"
+  },
+  "energy": {
+   "file": "/art/teams/energy.png",
+   "title": "Seal of the United States Department of Energy.svg",
+   "author": "The original uploader was K. Aainsqatsi at English Wikipedia .",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Energy.svg",
+   "color": "#163dc0"
+  },
+  "justice": {
+   "file": "/art/teams/justice.png",
+   "title": "Seal of the United States Department of Justice.svg",
+   "author": "U.S. government",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Justice.svg",
+   "color": "#b07d26"
+  },
+  "agriculture": {
+   "file": "/art/teams/agriculture.png",
+   "title": "Seal of the United States Department of Agriculture.svg",
+   "author": "U.S. Government. The original seal was designed by A. H. Baldwin, a USDA artist.",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Agriculture.svg",
+   "color": "#e5c94d"
+  },
+  "interior": {
+   "file": "/art/teams/interior.png",
+   "title": "Seal of the United States Department of the Interior.svg",
+   "author": "U.S. federal government",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_the_Interior.svg",
+   "color": "#aa6d40"
+  },
+  "homeland": {
+   "file": "/art/teams/homeland.png",
+   "title": "Seal of the United States Department of Homeland Security.svg",
+   "author": "DHS, as noted below.",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Homeland_Security.svg",
+   "color": "#2e78a8"
+  },
+  "hhs": {
+   "file": "/art/teams/hhs.png",
+   "title": "Seal of the United States Department of Health and Human Services.svg",
+   "author": "U.S. Government",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Health_and_Human_Services.svg",
+   "color": "#1615c1"
+  },
+  "education": {
+   "file": "/art/teams/education.png",
+   "title": "Seal of the United States Department of Education.svg",
+   "author": "Original seal by the U.S. Army Heraldry Directorate",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Education.svg",
+   "color": "#2b6db0"
+  },
+  "labor": {
+   "file": "/art/teams/labor.png",
+   "title": "Seal of the United States Department of Labor.svg",
+   "author": "U.S. Department of Labor",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Labor.svg",
+   "color": "#155ec1"
+  },
+  "hud": {
+   "file": "/art/teams/hud.png",
+   "title": "Seal of the United States Department of Housing and Urban Development.svg",
+   "author": "U.S. Government",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Housing_and_Urban_Development.svg",
+   "color": "#51aae1"
+  },
+  "nasa": {
+   "file": "/art/teams/nasa.png",
+   "title": "NASA logo.svg",
+   "author": "National Aeronautics and Space Administration",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_logo.svg",
+   "color": "#1856be"
+  },
+  "epa": {
+   "file": "/art/teams/epa.png",
+   "title": "Seal of the United States Environmental Protection Agency.svg",
+   "author": "Original: United States Environmental Protection Agency Vectorization: Cpicon92 Upload: Jadebenn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Environmental_Protection_Agency.svg",
+   "color": "#378ec9"
+  },
+  "sba": {
+   "file": "/art/teams/sba.png",
+   "title": "Seal of the United States Small Business Administration.svg",
+   "author": "U.S. Government",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Small_Business_Administration.svg",
+   "color": "#1867be"
+  },
+  "opm": {
+   "file": "/art/teams/opm.png",
+   "title": "Seal of the United States Office of Personnel Management.svg",
+   "author": "U.S. Government",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Office_of_Personnel_Management.svg",
+   "color": "#a46b32"
+  },
+  "nps": {
+   "file": "/art/teams/nps.png",
+   "title": "Logo of the United States National Park Service.svg",
+   "author": "U.S. government, National Park Service",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_of_the_United_States_National_Park_Service.svg",
+   "color": "#a6633a"
+  },
+  "transportation": {
+   "file": "/art/teams/transportation.png",
+   "title": "Seal of the United States Department of Transportation.svg",
+   "author": "Sakurambo",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Transportation.svg",
+   "color": "#477bb9"
+  },
+  "mta": {
+   "file": "/art/teams/mta.png",
+   "title": "MTA NYC logo.svg",
+   "author": "™/®Metropolitan Transportation Authority",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:MTA_NYC_logo.svg",
+   "color": "#1550c1"
+  }
+ },
+ "photos": {
+  "fhwa-3269": {
+   "file": "/art/photos/mario-cuomo-bridge-overhead.jpg",
+   "title": "Mario Cuomo Bridge Overhead.jpg",
+   "author": "Komzet",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Cuomo_Bridge_Overhead.jpg"
+  },
+  "fhwa-8222": {
+   "file": "/art/photos/hampton-roads-bridge-tunnel.jpg",
+   "title": "Hampton Roads Bridge Tunnel.jpg",
+   "author": "Ben Schumin",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hampton_Roads_Bridge_Tunnel.jpg"
+  },
+  "permits-104111": {
+   "file": "/art/photos/brent-spence-bridge-2025a.jpg",
+   "title": "Brent Spence Bridge 2025a.jpg",
+   "author": "Antony-22",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brent_Spence_Bridge_2025a.jpg"
+  },
+  "fta-transbay-downtown-rail-extension": {
+   "file": "/art/photos/salesforce-park-and-bus-bridge-seen-from-salesforce-tower.jpg",
+   "title": "Salesforce Park and bus bridge, seen from Salesforce Tower.jpg",
+   "author": "Fullmetal2887",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Salesforce_Park_and_bus_bridge,_seen_from_Salesforce_Tower.jpg"
+  },
+  "permits-126726": {
+   "file": "/art/photos/moynihan-train-hall-interior-dec-27-2022.jpg",
+   "title": "Moynihan Train Hall interior, Dec 27 2022.jpg",
+   "author": "D. Benjamin Miller",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Moynihan_Train_Hall_interior,_Dec_27_2022.jpg"
+  },
+  "fhwa-2299": {
+   "file": "/art/photos/evergreen-point-floating-bridge-looking-east-from-bike-trail.jpg",
+   "title": "Evergreen Point Floating Bridge - looking east from bike trail at west high-rise.jpg",
+   "author": "SounderBruce",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Evergreen_Point_Floating_Bridge_-_looking_east_from_bike_trail_at_west_high-rise.jpg"
+  },
+  "fta-interstate-bridge-replacement-ibr-program": {
+   "file": "/art/photos/interstatebridge.jpg",
+   "title": "InterstateBridge.jpg",
+   "author": "User:Cacophony",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:InterstateBridge.jpg"
+  },
+  "contract-w911xk22c0006": {
+   "file": "/art/photos/soo-locks-sault-ste-marie.png",
+   "title": "Soo Locks-Sault-Ste Marie.png",
+   "author": "U.S. Army Corps of Engineers soldier or employee",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Soo_Locks-Sault-Ste_Marie.png"
+  },
+  "mta-dashboard-t8010102": {
+   "file": "/art/photos/r211-a-train-approaching-80th-street-august-2025.jpg",
+   "title": "R211 A train approaching 80th Street August 2025.jpg",
+   "author": "4300streetcar",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:R211_A_train_approaching_80th_Street_August_2025.jpg"
+  },
+  "mta-11642": {
+   "file": "/art/photos/r211-a-train-approaching-80th-street-august-2025.jpg",
+   "title": "R211 A train approaching 80th Street August 2025.jpg",
+   "author": "4300streetcar",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:R211_A_train_approaching_80th_Street_August_2025.jpg"
+  },
+  "mta-12032": {
+   "file": "/art/photos/lirr-m9-train-approaching-jamaica-station-september-2025.jpg",
+   "title": "LIRR M9 train approaching Jamaica station September 2025.jpg",
+   "author": "4300streetcar",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LIRR_M9_train_approaching_Jamaica_station_September_2025.jpg"
+  },
+  "fhwa-1136": {
+   "file": "/art/photos/george-voinovich-bridge-09-2016.jpg",
+   "title": "George Voinovich Bridge 09-2016.jpg",
+   "author": "THD3",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Voinovich_Bridge_09-2016.jpg"
+  },
+  "fta-green-line-transformation-core-capacity-program": {
+   "file": "/art/photos/mbta-green-line-type-9-train-at-park-street-august-2024.jpg",
+   "title": "MBTA Green Line Type 9 Train at Park Street August 2024.jpg",
+   "author": "4300streetcar",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:MBTA_Green_Line_Type_9_Train_at_Park_Street_August_2024.jpg"
+  },
+  "nyc-sandresm1": {
+   "file": "/art/photos/east-river-park-walkway.jpg",
+   "title": "East River Park walkway.jpg",
+   "author": "Beyond My Ken",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:East_River_Park_walkway.jpg"
+  },
+  "fhwa-2373": {
+   "file": "/art/photos/betsy-ross-bridge-from-pennsauken-township-boat-ramp.jpg",
+   "title": "Betsy Ross Bridge from Pennsauken Township Boat Ramp.jpeg",
+   "author": "Dough4872",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Betsy_Ross_Bridge_from_Pennsauken_Township_Boat_Ramp.jpeg"
+  },
+  "contract-w912dw25c0001": {
+   "file": "/art/photos/usace-howard-a-hanson-dam.jpg",
+   "title": "USACE Howard A Hanson Dam.jpg",
+   "author": "U.S. Army Corps of Engineers, photographer not specified or unknown",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:USACE_Howard_A_Hanson_Dam.jpg"
+  },
+  "contract-n4008521c0077": {
+   "file": "/art/photos/portsmouth-naval-shipyard.jpg",
+   "title": "Portsmouth Naval Shipyard.jpg",
+   "author": null,
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Portsmouth_Naval_Shipyard.jpg"
+  },
+  "nyc-cs-gc-sfs": {
+   "file": "/art/photos/union-street-gowanus-new-york-october-2021-panorama-1.jpg",
+   "title": "Union Street Gowanus New York October 2021 panorama 1.jpg",
+   "author": "King of Hearts",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Union_Street_Gowanus_New_York_October_2021_panorama_1.jpg"
+  },
+  "fta-frontrunner-2x": {
+   "file": "/art/photos/frontrunner-jordan-narrows.jpg",
+   "title": "Frontrunner Jordan Narrows.jpg",
+   "author": "Isaac Madsen",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Frontrunner_Jordan_Narrows.jpg"
+  },
+  "fta-metro-blue-line-extension-bottineau-lrt": {
+   "file": "/art/photos/blue-line-warehouse-district.png",
+   "title": "Blue Line Warehouse District.png",
+   "author": "Central Corridor",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Line_Warehouse_District.png"
+  },
+  "contract-n6274223f4007-n6274222d1311": {
+   "file": "/art/photos/us-navy-090618-n-0676f-003-he-los-angeles-class-attack-subma.jpg",
+   "title": "US Navy 090618-N-0676F-003 he Los Angeles-class attack submarine USS Buffalo (SSN 715) undocks from Dry Dock 2 at Pearl Harbor Naval Shipyard.jpg",
+   "author": "U.S. Navy photo by Marshall Fukuki",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:US_Navy_090618-N-0676F-003_he_Los_Angeles-class_attack_submarine_USS_Buffalo_(SSN_715)_undocks_from_Dry_Dock_2_at_Pearl_Harbor_Naval_Shipyard.jpg"
+  },
+  "grant-ca-2016-017": {
+   "file": "/art/photos/wilshire-la-cienega-station-platform-2.jpg",
+   "title": "Wilshire La Cienega Station Platform 2.jpg",
+   "author": "DJTechYT",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilshire_La_Cienega_Station_Platform_2.jpg"
+  },
+  "grant-ca-2016-047": {
+   "file": "/art/photos/beverly-drive-station-construction-1.jpg",
+   "title": "Beverly Drive station construction 1.jpg",
+   "author": "Los Angeles Metro",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Beverly_Drive_station_construction_1.jpg"
+  },
+  "fta-bart-silicon-valley-phase-ii": {
+   "file": "/art/photos/berryessa-station-from-parking-garage-june-2020.jpg",
+   "title": "Berryessa station from parking garage, June 2020.JPG",
+   "author": "Pi.1415926535",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Berryessa_station_from_parking_garage,_June_2020.JPG"
+  },
+  "grant-ca-03-0818": {
+   "file": "/art/photos/berryessa-station-from-parking-garage-june-2020.jpg",
+   "title": "Berryessa station from parking garage, June 2020.JPG",
+   "author": "Pi.1415926535",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Berryessa_station_from_parking_garage,_June_2020.JPG"
+  },
+  "fhwa-1124": {
+   "file": "/art/photos/kosciuszko-bridge-2025a.jpg",
+   "title": "Kosciuszko Bridge 2025a.jpg",
+   "author": "Antony-22",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kosciuszko_Bridge_2025a.jpg"
+  },
+  "fhwa-2214": {
+   "file": "/art/photos/long-beach-international-gateway-bg.jpg",
+   "title": "Long Beach International Gateway BG.jpg",
+   "author": "Jengod",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Long_Beach_International_Gateway_BG.jpg"
+  },
+  "fhwa-5079": {
+   "file": "/art/photos/harbor-bridge-corpus.jpg",
+   "title": "Harbor Bridge -- Corpus.jpg",
+   "author": "Jim Evans",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Harbor_Bridge_--_Corpus.jpg"
+  },
+  "fhwa-3267": {
+   "file": "/art/photos/goethals-bridge-04-new-bridge.jpg",
+   "title": "Goethals Bridge 04 - New bridge.jpg",
+   "author": "Tdorante10",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Goethals_Bridge_04_-_New_bridge.jpg"
+  },
+  "fhwa-5918": {
+   "file": "/art/photos/2017-07-12-11-23-10-view-south-along-u-s-route-13-chesapeake.jpg",
+   "title": "2017-07-12 11 23 10 View south along U.S. Route 13 (Chesapeake Bay Bridge-Tunnel) crossing the North Channel of the Chesapeake Bay in Northampton County, Virginia.jpg",
+   "author": "Famartin",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2017-07-12_11_23_10_View_south_along_U.S._Route_13_(Chesapeake_Bay_Bridge-Tunnel)_crossing_the_North_Channel_of_the_Chesapeake_Bay_in_Northampton_County,_Virginia.jpg"
+  },
+  "fhwa-7937": {
+   "file": "/art/photos/pensacola-bay-bridge-2.jpg",
+   "title": "Pensacola Bay Bridge 2.jpg",
+   "author": "Skarz",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Pensacola_Bay_Bridge_2.jpg"
+  },
+  "fhwa-8602": {
+   "file": "/art/photos/i-275-aerial-howard-frankland-bridge.jpg",
+   "title": "I-275 Aerial - Howard Frankland Bridge.jpg",
+   "author": "formulanone",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:I-275_Aerial_-_Howard_Frankland_Bridge.jpg"
+  },
+  "grant-nj-2021-001": {
+   "file": "/art/photos/portal-bridge-nj.jpg",
+   "title": "Portal.Bridge.NJ.jpg",
+   "author": "NJTScottMaas",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Portal.Bridge.NJ.jpg"
+  },
+  "grant-ny-2024-015": {
+   "file": "/art/photos/njt-nec-enters-hudson-palisades.jpg",
+   "title": "NJT NEC enters Hudson Palisades.jpg",
+   "author": "Hudconja",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NJT_NEC_enters_Hudson_Palisades.jpg"
+  },
+  "grant-wa-2020-001": {
+   "file": "/art/photos/federal-way-downtown-station-platform-view-from-garage-dec-2.jpg",
+   "title": "Federal Way Downtown Station platform view from garage, Dec. 2025.jpg",
+   "author": "SounderBruce",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_Way_Downtown_Station_platform_view_from_garage,_Dec._2025.jpg"
+  },
+  "grant-wa-2018-013": {
+   "file": "/art/photos/t-line-in-the-stadium-district-tacoma-july-2025.jpg",
+   "title": "T Line in the Stadium District, Tacoma - July 2025.jpg",
+   "author": "SounderBruce",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:T_Line_in_the_Stadium_District,_Tacoma_-_July_2025.jpg"
+  },
+  "grant-ca-2016-021": {
+   "file": "/art/photos/san-diego-trolley-03.jpg",
+   "title": "San Diego Trolley 03.jpg",
+   "author": "Vmzp85",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Diego_Trolley_03.jpg"
+  },
+  "grant-mo-2021-001": {
+   "file": "/art/photos/kc-streetcar-26813012241.jpg",
+   "title": "KC Streetcar (26813012241).jpg",
+   "author": "Jason Doss from Kansas City, MO",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:KC_Streetcar_(26813012241).jpg"
+  },
+  "grant-az-2021-001": {
+   "file": "/art/photos/valley-light-rail-and-tempe-streetcar-at-dorsey-ln-apache-bl.jpg",
+   "title": "Valley Light Rail and Tempe Streetcar at Dorsey Ln-Apache Blvd.jpg",
+   "author": "Dbrant06",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Valley_Light_Rail_and_Tempe_Streetcar_at_Dorsey_Ln-Apache_Blvd.jpg"
+  },
+  "grant-il-2025-001": {
+   "file": "/art/photos/aerial-view-of-95th-station-october-2024.jpg",
+   "title": "Aerial view of 95th station, October 2024.JPG",
+   "author": "Pi.1415926535",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_95th_station,_October_2024.JPG"
+  },
+  "grant-or-2021-036": {
+   "file": "/art/photos/trimet-red-line-train-south-of-parkrose-sumner-tc-2026-09-01.jpg",
+   "title": "TriMet Red Line train south of Parkrose-Sumner TC (2026-09-01).jpg",
+   "author": "Maia.sh",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:TriMet_Red_Line_train_south_of_Parkrose-Sumner_TC_(2026-09-01).jpg"
+  },
+  "grant-ma-2018-004": {
+   "file": "/art/photos/medford-tufts-mbta-station-opening-day.jpg",
+   "title": "Medford Tufts MBTA Station Opening Day.jpg",
+   "author": "Hutima",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Medford_Tufts_MBTA_Station_Opening_Day.jpg"
+  },
+  "grant-nc-03-0082": {
+   "file": "/art/photos/unc-charlotte-main-station-platform.jpg",
+   "title": "UNC Charlotte–Main station platform.jpg",
+   "author": "Jacob G. from Cleveland, United States",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:UNC_Charlotte%E2%80%93Main_station_platform.jpg"
+  },
+  "contract-w912p521c0015": {
+   "file": "/art/photos/kentucky-dam-2.jpg",
+   "title": "Kentucky Dam 2.jpg",
+   "author": "TVA Web Team",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kentucky_Dam_2.jpg"
+  },
+  "contract-w911wn24c8011": {
+   "file": "/art/photos/montgomery-locks-and-dam.jpg",
+   "title": "Montgomery Locks and Dam.jpeg",
+   "author": "army corps of engineers",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Montgomery_Locks_and_Dam.jpeg"
+  },
+  "contract-w912dw18c0011": {
+   "file": "/art/photos/mud-mountain-dam.jpg",
+   "title": "Mud Mountain Dam.jpg",
+   "author": "ECTran71",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mud_Mountain_Dam.jpg"
+  },
+  "contract-19aqmm18c0242": {
+   "file": "/art/photos/us-embassy-new-delhi.jpg",
+   "title": "US Embassy New Delhi.jpg",
+   "author": "Soumya S Das",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:US_Embassy_New_Delhi.jpg"
+  },
+  "contract-33330222cf0010453": {
+   "file": "/art/photos/si-museum-support-center.jpg",
+   "title": "SI Museum Support Center.jpg",
+   "author": "Matijastrlic",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SI_Museum_Support_Center.jpg"
+  },
+  "doe-19-sc-14-second-target-station-facility-and-infrastructure": {
+   "file": "/art/photos/oak-ridge-national-laboratory-aerial-view.jpg",
+   "title": "Oak Ridge National Laboratory Aerial View.jpg",
+   "author": "Oak Ridge Office of Environmental Management, U.S. Department of Energy",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Oak_Ridge_National_Laboratory_Aerial_View.jpg"
+  },
+  "doe-21-d-512-01-los-alamos-plutonium-pit-production-project-decontamination-and-demo": {
+   "file": "/art/photos/los-alamos-aerial-view.jpg",
+   "title": "Los Alamos aerial view.jpeg",
+   "author": "Los Alamos National Laboratory",
+   "license": "Attribution",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Alamos_aerial_view.jpeg"
+  },
+  "doe-21-d-512-02-los-alamos-plutonium-pit-production-project-30-base-equipment-instal": {
+   "file": "/art/photos/los-alamos-aerial-view.jpg",
+   "title": "Los Alamos aerial view.jpeg",
+   "author": "Los Alamos National Laboratory",
+   "license": "Attribution",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Alamos_aerial_view.jpeg"
+  },
+  "doe-18-sc-13-linac-coherent-light-source-ii-high-energy-lcls-ii-he": {
+   "file": "/art/photos/slac-aerial.jpg",
+   "title": "SLAC aerial.jpg",
+   "author": "Dicklyon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SLAC_aerial.jpg"
+  },
+  "doe-11-sc-41-muon-to-electron-conversion-experiment": {
+   "file": "/art/photos/fermilab-robert-rathbun-wilson-hall-2011.jpg",
+   "title": "Fermilab Robert Rathbun Wilson Hall 2011.jpg",
+   "author": "CramBetter.com",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fermilab_Robert_Rathbun_Wilson_Hall_2011.jpg"
+  },
+  "doe-01-d-416-waste-treatment-and-immobilization-plant": {
+   "file": "/art/photos/department-of-energy-secretary-chu-7825634086.jpg",
+   "title": "Department of Energy Secretary Chu (7825634086).jpg",
+   "author": "ENERGY.GOV",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Department_of_Energy_Secretary_Chu_(7825634086).jpg"
+  },
+  "nyc-brc156g": {
+   "file": "/art/photos/manhattan-bridge-new-york-city-20231001-1051-0959.jpg",
+   "title": "Manhattan Bridge, New York City, 20231001 1051 0959.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manhattan_Bridge,_New_York_City,_20231001_1051_0959.jpg"
+  },
+  "nyc-brc253d": {
+   "file": "/art/photos/williamsburg-bridge-full.jpg",
+   "title": "Williamsburg Bridge full.jpg",
+   "author": "Praneeth Thalla",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Williamsburg_Bridge_full.jpg"
+  },
+  "nyc-brc253e": {
+   "file": "/art/photos/williamsburg-bridge-full.jpg",
+   "title": "Williamsburg Bridge full.jpg",
+   "author": "Praneeth Thalla",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Williamsburg_Bridge_full.jpg"
+  },
+  "nyc-hb1070wb": {
+   "file": "/art/photos/williamsburg-bridge-full.jpg",
+   "title": "Williamsburg Bridge full.jpg",
+   "author": "Praneeth Thalla",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Williamsburg_Bridge_full.jpg"
+  },
+  "nyc-brc270d": {
+   "file": "/art/photos/brooklyn-bridge-and-the-lower-manhattan-skyline-from-pebble-.jpg",
+   "title": "Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg",
+   "author": "Christian David",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg"
+  },
+  "nyc-brkq24063": {
+   "file": "/art/photos/pulaski-bridge-from-west-jeh.jpg",
+   "title": "Pulaski Bridge from west jeh.JPG",
+   "author": "Jim.henderson",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Pulaski_Bridge_from_west_jeh.JPG"
+  },
+  "nyc-cro-208b": {
+   "file": "/art/photos/new-york-croton-dam-and-reservoir-nara-68144937-cropped.jpg",
+   "title": "New York - Croton Dam and Reservoir - NARA - 68144937 (cropped).jpg",
+   "author": "Captain A.W. Stevens, U.S. Army",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_-_Croton_Dam_and_Reservoir_-_NARA_-_68144937_(cropped).jpg"
+  },
+  "nyc-cat-213": {
+   "file": "/art/photos/ashokan-reservoir-and-burroughs-range.jpg",
+   "title": "Ashokan Reservoir and Burroughs Range.jpg",
+   "author": "Daniel Case",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ashokan_Reservoir_and_Burroughs_Range.jpg"
+  },
+  "nyc-hbm1147": {
+   "file": "/art/photos/nyc-broadway-bridge.jpg",
+   "title": "NYC Broadway Bridge.jpg",
+   "author": "Arnoldius",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NYC_Broadway_Bridge.jpg"
+  },
+  "nyc-dep-dra": {
+   "file": "/art/photos/rondout-reservoir-2.jpg",
+   "title": "Rondout Reservoir 2.jpg",
+   "author": "Daniel Case",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Rondout_Reservoir_2.jpg"
+  },
+  "nyc-batcihlc": {
+   "file": "/art/photos/brooklyn-army-terminal-samsebeskazal-livejournal-com-05895-1.jpg",
+   "title": "Brooklyn Army Terminal samsebeskazal.livejournal.com-05895 (11061174314).jpg",
+   "author": "Dennis from Нью-Йорк, Россия",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Army_Terminal_samsebeskazal.livejournal.com-05895_(11061174314).jpg"
+  },
+  "nyc-p-202018a": {
+   "file": "/art/photos/view-of-brooklyn-bridge-park-from-manhattan-bridge.jpg",
+   "title": "View of Brooklyn Bridge Park from Manhattan Bridge.jpg",
+   "author": "(User: Wgreaves )",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Brooklyn_Bridge_Park_from_Manhattan_Bridge.jpg"
+  },
+  "fta-eastside-transit-corridor-phase-2-project": {
+   "file": "/art/photos/la-metro-atlantic-station-platform-october-2023.jpg",
+   "title": "LA Metro Atlantic station platform, October 2023.jpg",
+   "author": "OrdinaryScarlett",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LA_Metro_Atlantic_station_platform,_October_2023.jpg"
+  },
+  "mta-dashboard-d804vn12": {
+   "file": "/art/photos/verrazano-bridge2.jpg",
+   "title": "Verrazano Bridge2.jpg",
+   "author": "H.L.I.T.",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Verrazano_Bridge2.jpg"
+  },
+  "mta-dashboard-d807vnpt": {
+   "file": "/art/photos/verrazano-bridge2.jpg",
+   "title": "Verrazano Bridge2.jpg",
+   "author": "H.L.I.T.",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Verrazano_Bridge2.jpg"
+  },
+  "mta-dashboard-d801tn49": {
+   "file": "/art/photos/throgsneckbridge.jpg",
+   "title": "ThrogsNeckBridge.jpg",
+   "author": "Roadrunnermeep",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ThrogsNeckBridge.jpg"
+  },
+  "mta-dashboard-d801tn87": {
+   "file": "/art/photos/throgsneckbridge.jpg",
+   "title": "ThrogsNeckBridge.jpg",
+   "author": "Roadrunnermeep",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ThrogsNeckBridge.jpg"
+  },
+  "mta-dashboard-d807tnpt": {
+   "file": "/art/photos/throgsneckbridge.jpg",
+   "title": "ThrogsNeckBridge.jpg",
+   "author": "Roadrunnermeep",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ThrogsNeckBridge.jpg"
+  }
+ }
+}

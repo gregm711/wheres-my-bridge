@@ -1,0 +1,462 @@
+{
+ "rail_tunnel_usd_per_mile": {
+  "value": 441,
+  "unit": "million 2025 US dollars per mile",
+  "year": "2025 dollars (projects mostly completed since 2000)",
+  "statement": "Outside the United States, mostly underground urban rail lines in Eno's database cost about $441 million per mile to build, in today's dollars.",
+  "working": "Eno 2022 Table 4, non-US tunnelled (80%+ below ground) average $371M per mile (2021 US$, OECD PPP conversion; Eno used the ENR Construction Cost Index for its own inflation). Brought to 2025 with CPI-U annual averages: 321.943/270.970=1.1881; 371x1.1881=440.8. Cross-check: Eno 2021 Table 2 non-US figure $346M (2020 US$) x (321.943/258.811)=430.4.",
+  "sources": [
+   {
+    "name": "Eno Center, On the Right Track (Sept 2022), Table 4",
+    "url": "https://projectdelivery.enotrans.org/wp-content/uploads/2022/09/On-the-Right-Track.pdf"
+   },
+   {
+    "name": "Eno Center, Saving Time and Making Cents (2021), Table 2",
+    "url": "https://projectdelivery.enotrans.org/wp-content/uploads/2021/07/Saving-Time-and-Making-Cents-A-Blueprint-for-Building-Transit-Better.pdf"
+   },
+   {
+    "name": "BLS CPI-U annual averages (series CUUR0000SA0)",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2019&endyear=2025&annualaverage=true"
+   }
+  ],
+  "confidence": "medium",
+  "caveats": "Simple average across many countries, not only rich ones (includes e.g. Chile, Mexico, South Africa in the database), with wide spread (2022 country averages $120M to $569M). Eno 2022 does not print the non-US sample size; 2021 had 42 non-US tunnelled projects. CPI-U is a general price index, not a construction index. Project scope (vehicles, depots, land) is not fully consistent. The Transit Costs Project (transitcosts.com Italy case) cites a global metro average of $280M per km (about $450M per mile, includes the US), consistent with this."
+ },
+ "rail_surface_usd_per_mile": {
+  "value": 106,
+  "unit": "million 2025 US dollars per mile",
+  "year": "2025 dollars (projects mostly completed since 2000)",
+  "statement": "Outside the United States, mostly ground-level urban rail lines in Eno's database cost about $106 million per mile to build, in today's dollars.",
+  "working": "Eno 2022 Table 4, non-US at-grade average $89M per mile (2021 US$, OECD PPP conversion; Eno used the ENR Construction Cost Index for its own inflation). Brought to 2025 with CPI-U annual averages: 321.943/270.970=1.1881; 89x1.1881=105.7. Cross-check: Eno 2021 Table 2 non-US figure $81M (2020 US$) x (321.943/258.811)=100.8.",
+  "sources": [
+   {
+    "name": "Eno Center, On the Right Track (Sept 2022), Table 4",
+    "url": "https://projectdelivery.enotrans.org/wp-content/uploads/2022/09/On-the-Right-Track.pdf"
+   },
+   {
+    "name": "Eno Center, Saving Time and Making Cents (2021), Table 2",
+    "url": "https://projectdelivery.enotrans.org/wp-content/uploads/2021/07/Saving-Time-and-Making-Cents-A-Blueprint-for-Building-Transit-Better.pdf"
+   },
+   {
+    "name": "BLS CPI-U annual averages (series CUUR0000SA0)",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2019&endyear=2025&annualaverage=true"
+   }
+  ],
+  "confidence": "medium",
+  "caveats": "AT-GRADE only. Elevated lines are NOT covered and normally cost more, so do not score mostly elevated lines against this. The 2021 cross-check uses projects 0-20% tunnelled, which can include elevated track. Many comparison lines are European street trams (German average about $35M per mile) which are simpler than US light rail with bridges and grade separation, so this can make US systems look unfairly expensive."
+ },
+ "improper_payment_limit_pct": {
+  "value": 10,
+  "unit": "percent of program payments",
+  "year": "current law",
+  "statement": "Federal law says an agency is out of compliance if a program it estimates has an improper payment rate of 10 percent or higher.",
+  "working": "31 U.S.C. 3351(2)(F): compliance requires a reported improper payment rate of less than 10 percent for each program with a published estimate.",
+  "sources": [
+   {
+    "name": "31 U.S.C. 3351 (definition of compliance)",
+    "url": "https://www.law.cornell.edu/uscode/text/31/3351"
+   }
+  ],
+  "confidence": "high",
+  "caveats": "A legal compliance ceiling, not a target for good performance. Improper includes payments lacking documentation, not only fraud or waste."
+ },
+ "improper_payment_significant_pct": {
+  "value": 1.5,
+  "unit": "percent of program outlays",
+  "year": "current law",
+  "statement": "Federal law treats improper payments as significant if they may exceed both $10 million and 1.5 percent of a program's spending, or $100 million regardless of the percentage.",
+  "working": "31 U.S.C. 3352(a)(3)(A): 'significant' means improper plus undeterminable payments may have exceeded (i) $10,000,000 and 1.5 percent of program outlays, or (ii) $100,000,000.",
+  "sources": [
+   {
+    "name": "31 U.S.C. 3352(a)(3)(A)",
+    "url": "https://www.law.cornell.edu/uscode/text/31/3352"
+   }
+  ],
+  "confidence": "high",
+  "caveats": "Both parts of test (i) must be met. A risk-screening threshold, not a pass mark. A large program can be flagged below 1.5 percent via the $100M test.",
+  "thresholdsUsd": {
+   "withPct": 10000000,
+   "regardless": 100000000
+  }
+ },
+ "nhs_bridge_poor_limit_pct": {
+  "value": 10,
+  "unit": "percent of bridge deck area in poor condition",
+  "year": "current law",
+  "statement": "States are penalized if more than 10 percent of the deck area of their National Highway System bridges is in poor condition.",
+  "working": "23 U.S.C. 119(f)(2): penalty when more than 10 percent of total NHS bridge deck area in a state has been on poor bridges for the 3-year period preceding the determination. 23 CFR 490.411(a): the share shall not exceed 10.0 percent.",
+  "sources": [
+   {
+    "name": "23 U.S.C. 119",
+    "url": "https://www.law.cornell.edu/uscode/text/23/119"
+   },
+   {
+    "name": "23 CFR 490.411",
+    "url": "https://www.law.cornell.edu/cfr/text/23/490.411"
+   }
+  ],
+  "confidence": "high",
+  "caveats": "Applies to NHS bridges, by state, weighted by deck area. It is a minimum standard; do not apply it to counts of bridges or to local non-NHS bridges without saying so. The regulation text says 'Structurally Deficient' (any of deck, superstructure, substructure or culvert rated 4 or lower)."
+ },
+ "interstate_poor_limit_pct": {
+  "value": 5,
+  "unit": "percent of Interstate lane-miles in poor condition",
+  "year": "current law",
+  "statement": "No more than 5 percent of a state's Interstate lane-miles may be in poor condition.",
+  "working": "23 CFR 490.315(a): not to exceed 5.0 percent; 490.315(b): 10.0 percent for Alaska.",
+  "sources": [
+   {
+    "name": "23 CFR 490.315",
+    "url": "https://www.law.cornell.edu/cfr/text/23/490.315"
+   }
+  ],
+  "confidence": "high",
+  "caveats": "Interstate only; Alaska's limit is 10 percent. FHWA 'poor' has its own definition (490.313) and is not the same as other road-roughness ratings."
+ },
+ "project_contingency_pct": {
+  "value": 10,
+  "unit": "percent cost growth over the original baseline",
+  "year": "2026",
+  "statement": "The US Energy Department counts a major project as on target if it finishes no more than 10 percent over the budget first formally set.",
+  "working": "DOE O 413.3C exemption criterion (p.4): 'Completed 90% of projects across a 3-year rolling average, not to exceed by more than 10% of the original cost and schedule baselines for the original approved scope at CD-2' (capital asset projects above the minor construction threshold or $50 million, whichever is higher). CD-2 is the point where the budget and schedule are formally set.",
+  "sources": [
+   {
+    "name": "DOE Order 413.3C, Program and Project Management for the Acquisition of Capital Assets (approved 08-05-2026)",
+    "url": "https://www.energy.gov/documents/doe-o-413-3-cprogram-and-project-management-acquisition-capital-assets2026-07-23pdf"
+   }
+  ],
+  "confidence": "medium",
+  "caveats": "An Energy Department standard for its own projects, not a government-wide or transportation rule. It is measured against the budget set after design work (CD-2), not early planning estimates, so comparing it with growth from a first announced estimate would make transportation projects look unfairly bad. This is allowed cost growth, not a contingency reserve percentage."
+ },
+ "schedule_slip_pct": {
+  "value": 10,
+  "unit": "percent schedule growth over the original baseline",
+  "year": "2026",
+  "statement": "The same Energy Department standard allows no more than a 10 percent slip from the first formally set schedule.",
+  "working": "DOE O 413.3C exemption criterion (p.4): 'Completed 90% of projects across a 3-year rolling average, not to exceed by more than 10% of the original cost and schedule baselines for the original approved scope at CD-2' (capital asset projects above the minor construction threshold or $50 million, whichever is higher). CD-2 is the point where the budget and schedule are formally set.",
+  "sources": [
+   {
+    "name": "DOE Order 413.3C, Program and Project Management for the Acquisition of Capital Assets (approved 08-05-2026)",
+    "url": "https://www.energy.gov/documents/doe-o-413-3-cprogram-and-project-management-acquisition-capital-assets2026-07-23pdf"
+   }
+  ],
+  "confidence": "medium",
+  "caveats": "An Energy Department standard for its own projects, not a government-wide or transportation rule. It is measured against the budget set after design work (CD-2), not early planning estimates, so comparing it with growth from a first announced estimate would make transportation projects look unfairly bad."
+ },
+ "bus_usd_per_trip": {
+  "value": 2.06,
+  "unit": "2025 US dollars (PPP) per boarding",
+  "year": "2024",
+  "statement": "In comparable big-city systems abroad, running the bus costs about this much each time someone boards.",
+  "working": "Median of 3. London: GBP 2,454m/1,842m = GBP 1.332; PPP 2.06, market FX 1.75. Vancouver: (C$1,015.5m bus operations - HandyDART 1.3m x C$57.11)/261.8m = C$3.60; PPP 3.21, market 2.69. Hong Kong: (HK$7,150.3m KMB + HK$578.2m Long Win - HK$1,162.2m depreciation)/988.6m = HK$6.64; PPP 1.21, market 0.87. PPP 2024: GBP 0.664153, CAD 1.150472, HKD 5.620643. FX 2024: 0.782415, 1.369360, 7.803833. Inflation 2024 to 2025: 321.943/313.689.",
+  "sources": [
+   {
+    "name": "TfL Annual Report and Statement of Accounts 2024/25",
+    "url": "https://content.tfl.gov.uk/tfl-annual-report-and-statement-of-accounts-2024-25.pdf"
+   },
+   {
+    "name": "TransLink 2024 Statutory Annual Report",
+    "url": "https://www.translink.ca/-/media/translink/documents/about-translink/corporate-reports/statutory_annual_report/2024_statutory_annual_report.pdf"
+   },
+   {
+    "name": "TransLink 2024 Transit Service Performance Review, Figure 3",
+    "url": "https://www.translink.ca/-/media/translink/documents/plans-and-projects/managing-the-transit-network/tspr/2024_transit_service_performance_review.pdf"
+   },
+   {
+    "name": "TransLink Accountability Report 2024",
+    "url": "https://www.translink.ca/-/media/translink/documents/about-translink/corporate-reports/accountability_reports/2024/accountability_report_2024.pdf"
+   },
+   {
+    "name": "Transport International Holdings 2024 results announcement",
+    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0320/2025032000933.pdf"
+   },
+   {
+    "name": "World Bank, PPP conversion factor, GDP (PA.NUS.PPP) and official exchange rate (PA.NUS.FCRF)",
+    "url": "https://api.worldbank.org/v2/country/GBR;CAN;HKG/indicator/PA.NUS.PPP?format=json&date=2023:2025"
+   },
+   {
+    "name": "BLS CPI-U annual averages (series CUUR0000SA0)",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2019&endyear=2025&annualaverage=true"
+   }
+  ],
+  "confidence": "low",
+  "caveats": "Cost excludes capital and depreciation. Counts are boardings (each vehicle boarded), so compare with US unlinked passenger trips (NTD), not linked journeys. Foreign peers are very dense cities with heavy ridership, which can make US systems look unfairly expensive. Employee health care is largely tax-funded abroad, and pension and overhead treatment differ. Peer corporate overhead is partly left out (TransLink, TfL). Vancouver boardings are estimated as weekday x 250 + Saturday x 52 + Sunday/holiday x 64. TfL's year runs April 2024 to March 2025. Toronto, Montreal, Sydney and Melbourne are not included."
+ },
+ "subway_usd_per_trip": {
+  "value": 2.54,
+  "unit": "2025 US dollars (PPP) per boarding",
+  "year": "2024",
+  "statement": "In comparable metro systems abroad, running the subway costs about this much per ride.",
+  "working": "Median of 3. London Underground GBP 2,727m/1,216m = GBP 2.243; PPP 3.47, market 2.94. MTR HK$6.29 per passenger; PPP 1.15, market 0.83. Vancouver rail C$449.8m/158.1m = C$2.84; PPP 2.54, market 2.13. Same PPP, FX and inflation factors as bus_usd_per_trip.",
+  "sources": [
+   {
+    "name": "TfL Annual Report and Statement of Accounts 2024/25",
+    "url": "https://content.tfl.gov.uk/tfl-annual-report-and-statement-of-accounts-2024-25.pdf"
+   },
+   {
+    "name": "TransLink 2024 Statutory Annual Report",
+    "url": "https://www.translink.ca/-/media/translink/documents/about-translink/corporate-reports/statutory_annual_report/2024_statutory_annual_report.pdf"
+   },
+   {
+    "name": "TransLink 2024 Transit Service Performance Review, Figure 3",
+    "url": "https://www.translink.ca/-/media/translink/documents/plans-and-projects/managing-the-transit-network/tspr/2024_transit_service_performance_review.pdf"
+   },
+   {
+    "name": "MTR Corporation ten-year statistics",
+    "url": "https://www.mtr.com.hk/archive/corporate/ch/investor/10yr_stat_en.pdf"
+   },
+   {
+    "name": "World Bank, PPP conversion factor, GDP (PA.NUS.PPP) and official exchange rate (PA.NUS.FCRF)",
+    "url": "https://api.worldbank.org/v2/country/GBR;CAN;HKG/indicator/PA.NUS.PPP?format=json&date=2023:2025"
+   },
+   {
+    "name": "BLS CPI-U annual averages (series CUUR0000SA0)",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0?startyear=2019&endyear=2025&annualaverage=true"
+   }
+  ],
+  "confidence": "low",
+  "caveats": "Cost excludes capital and depreciation. Counts are boardings (each vehicle boarded), so compare with US unlinked passenger trips (NTD), not linked journeys. Foreign peers are very dense cities with heavy ridership, which can make US systems look unfairly expensive. Employee health care is largely tax-funded abroad, and pension and overhead treatment differ. Peer corporate overhead is partly left out (TransLink, TfL). The three definitions differ: MTR counts passengers across all its Hong Kong rail and bus operations; London journeys are not the same as US line-by-line boardings; Vancouver includes commuter rail and a concession-run line, with estimated boardings. The spread is about threefold, so treat as indicative only."
+ },
+ "peers": [
+  {
+   "league": "city-buses",
+   "name": "London Buses",
+   "country": "United Kingdom",
+   "iso2": "gb",
+   "year": "2024/25",
+   "costPerTripUsd": 2.06,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": null,
+   "tunnelShare": null,
+   "operator": "private contractor",
+   "basis": "GDP PPP (World Bank) then CPI-U to 2025 dollars; Bus division cost GBP 2,454m / 1,842m journeys; excludes depreciation.",
+   "sourceUrl": "https://content.tfl.gov.uk/tfl-annual-report-and-statement-of-accounts-2024-25.pdf"
+  },
+  {
+   "league": "city-buses",
+   "name": "TransLink bus and SeaBus (Vancouver)",
+   "country": "Canada",
+   "iso2": "ca",
+   "year": "2024",
+   "costPerTripUsd": 3.21,
+   "costPerHourUsd": 146.23,
+   "tripsPerHour": 45.6,
+   "costPerMileUsd": null,
+   "tunnelShare": null,
+   "operator": "mixed",
+   "basis": "GDP PPP (World Bank) then CPI-U to 2025 dollars; Bus Operations expense less HandyDART; boardings estimated from published daily averages.",
+   "sourceUrl": "https://www.translink.ca/-/media/translink/documents/about-translink/corporate-reports/statutory_annual_report/2024_statutory_annual_report.pdf"
+  },
+  {
+   "league": "city-buses",
+   "name": "KMB and Long Win (Hong Kong)",
+   "country": "Hong Kong",
+   "iso2": "hk",
+   "year": "2024",
+   "costPerTripUsd": 1.21,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": null,
+   "tunnelShare": null,
+   "operator": "private contractor",
+   "basis": "GDP PPP (World Bank) then CPI-U to 2025 dollars; Operating expenses less franchised-bus depreciation HK$6,566m / 988.6m trips.",
+   "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0320/2025032000933.pdf"
+  },
+  {
+   "league": "subways",
+   "name": "London Underground",
+   "country": "United Kingdom",
+   "iso2": "gb",
+   "year": "2024/25",
+   "costPerTripUsd": 3.47,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": null,
+   "tunnelShare": null,
+   "operator": "public",
+   "basis": "GDP PPP (World Bank) then CPI-U to 2025 dollars; Gross expenditure GBP 2,727m / 1,216m journeys; excludes depreciation.",
+   "sourceUrl": "https://content.tfl.gov.uk/tfl-annual-report-and-statement-of-accounts-2024-25.pdf"
+  },
+  {
+   "league": "subways",
+   "name": "MTR Hong Kong transport operations",
+   "country": "Hong Kong",
+   "iso2": "hk",
+   "year": "2024",
+   "costPerTripUsd": 1.15,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": null,
+   "tunnelShare": null,
+   "operator": "mixed",
+   "basis": "GDP PPP (World Bank) then CPI-U to 2025 dollars; Published operating cost HK$6.29 per passenger (metro-dominated, includes other rail and bus).",
+   "sourceUrl": "https://www.mtr.com.hk/archive/corporate/ch/investor/10yr_stat_en.pdf"
+  },
+  {
+   "league": "subways",
+   "name": "SkyTrain and West Coast Express (Vancouver)",
+   "country": "Canada",
+   "iso2": "ca",
+   "year": "2024",
+   "costPerTripUsd": 2.54,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": null,
+   "tunnelShare": null,
+   "operator": "mixed",
+   "basis": "GDP PPP (World Bank) then CPI-U to 2025 dollars; Rail Operations expense C$449.8m / about 158m boardings estimated from daily averages.",
+   "sourceUrl": "https://www.translink.ca/-/media/translink/documents/about-translink/corporate-reports/statutory_annual_report/2024_statutory_annual_report.pdf"
+  },
+  {
+   "league": "rail-building",
+   "name": "Toulouse Metro Line B",
+   "country": "France",
+   "iso2": "fr",
+   "year": "cost in 2020 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 218931838,
+   "tunnelShare": 1.0,
+   "operator": null,
+   "basis": "Eno per-mile figure $176M (2020 US$, PPP) x CPI-U 1.2439 to 2025.",
+   "sourceUrl": "https://projectdelivery.enotrans.org/wp-content/uploads/2021/07/Saving-Time-and-Making-Cents-A-Blueprint-for-Building-Transit-Better.pdf"
+  },
+  {
+   "league": "rail-building",
+   "name": "Oslo L\u00f8ren Line",
+   "country": "Norway",
+   "iso2": "no",
+   "year": "cost in 2020 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 189077497,
+   "tunnelShare": null,
+   "operator": null,
+   "basis": "Eno per-mile figure $152M (2020 US$, PPP) x CPI-U 1.2439 to 2025.",
+   "sourceUrl": "https://enotrans.org/?p=9383"
+  },
+  {
+   "league": "rail-building",
+   "name": "Oslo Ring Line",
+   "country": "Norway",
+   "iso2": "no",
+   "year": "cost in 2020 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 87075163,
+   "tunnelShare": null,
+   "operator": null,
+   "basis": "Eno per-mile figure $70M (2020 US$, PPP) x CPI-U 1.2439 to 2025.",
+   "sourceUrl": "https://enotrans.org/?p=9383"
+  },
+  {
+   "league": "rail-building",
+   "name": "Cologne North-South light rail",
+   "country": "Germany",
+   "iso2": "de",
+   "year": "cost in 2020 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 830945841,
+   "tunnelShare": null,
+   "operator": null,
+   "basis": "Eno per-mile figure $668M (2020 US$, PPP) x CPI-U 1.2439 to 2025.",
+   "sourceUrl": "https://enotrans.org/?p=9383"
+  },
+  {
+   "league": "rail-building",
+   "name": "Leipzig City Tunnel",
+   "country": "Germany",
+   "iso2": "de",
+   "year": "cost in 2020 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 885678800,
+   "tunnelShare": null,
+   "operator": null,
+   "basis": "Eno per-mile figure $712M (2020 US$, PPP) x CPI-U 1.2439 to 2025.",
+   "sourceUrl": "https://enotrans.org/?p=9383"
+  },
+  {
+   "league": "rail-building",
+   "name": "D\u00fcsseldorf Wehrhahn Line",
+   "country": "Germany",
+   "iso2": "de",
+   "year": "cost in 2020 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 843385150,
+   "tunnelShare": null,
+   "operator": null,
+   "basis": "Eno per-mile figure $678M (2020 US$, PPP) x CPI-U 1.2439 to 2025.",
+   "sourceUrl": "https://enotrans.org/?p=9383"
+  },
+  {
+   "league": "rail-building",
+   "name": "Gautrain (Johannesburg-Pretoria, commuter rail)",
+   "country": "South Africa",
+   "iso2": "za",
+   "year": "cost in 2020 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 192809289,
+   "tunnelShare": 0.18,
+   "operator": null,
+   "basis": "Eno per-mile figure $155M (2020 US$, PPP) x CPI-U 1.2439 to 2025.",
+   "sourceUrl": "https://enotrans.org/?p=9383"
+  },
+  {
+   "league": "rail-building",
+   "name": "Minatomirai Line (Yokohama)",
+   "country": "Japan",
+   "iso2": "jp",
+   "year": "cost in 2021 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 1544546998,
+   "tunnelShare": null,
+   "operator": null,
+   "basis": "Eno per-mile figure $1300M (2021 US$, PPP) x CPI-U 1.1881 to 2025.",
+   "sourceUrl": "https://projectdelivery.enotrans.org/wp-content/uploads/2022/09/On-the-Right-Track.pdf"
+  },
+  {
+   "league": "rail-building",
+   "name": "Sydney L2 and L3 light rail",
+   "country": "Australia",
+   "iso2": "au",
+   "year": "cost in 2021 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 386136749,
+   "tunnelShare": 0.0,
+   "operator": null,
+   "basis": "Eno per-mile figure $325M (2021 US$, PPP) x CPI-U 1.1881 to 2025.",
+   "sourceUrl": "https://projectdelivery.enotrans.org/wp-content/uploads/2022/09/On-the-Right-Track.pdf"
+  },
+  {
+   "league": "rail-building",
+   "name": "South Korea U-Line automated light rail",
+   "country": "South Korea",
+   "iso2": "kr",
+   "year": "cost in 2021 dollars",
+   "costPerTripUsd": null,
+   "costPerHourUsd": null,
+   "tripsPerHour": null,
+   "costPerMileUsd": 115246968,
+   "tunnelShare": null,
+   "operator": null,
+   "basis": "Eno per-mile figure $97M (2021 US$, PPP) x CPI-U 1.1881 to 2025.",
+   "sourceUrl": "https://projectdelivery.enotrans.org/wp-content/uploads/2022/09/On-the-Right-Track.pdf"
+  }
+ ]
+}

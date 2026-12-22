@@ -1,0 +1,332 @@
+{
+ "comparisons": [
+  {
+   "key": "bus-same-agency-hour",
+   "title": "When one transit agency uses both, who runs a bus hour for less?",
+   "level": "local",
+   "unit": "per bus hour in service",
+   "better": "lower",
+   "public": {
+    "label": "Its own staff (median)",
+    "value": 191.16,
+    "year": "2025",
+    "n": 33
+   },
+   "private": {
+    "label": "Its contractor (median)",
+    "value": 129.73,
+    "year": "2025",
+    "n": 33
+   },
+   "quality": {
+    "measure": "Major mechanical breakdowns",
+    "public": 6.82,
+    "private": 4.22,
+    "better": "lower",
+    "unit": "per 100,000 miles in service"
+   },
+   "winner": "private",
+   "summary": "At agencies that use both, the contractor's cost per bus hour is typically about 39% lower, and it was cheaper at 29 of 33. Its buses also broke down less.",
+   "fairness": "Same city and same manager, but not the same routes: agencies usually keep the busiest ones. Contracted buses may be newer, smaller or driven fewer hard miles.",
+   "working": "ingest/public_private.py: mode MB, full reporters that are government bodies, at least 5,000 revenue hours, no FTA 'questionable' flag; contracted rows only where every listed seller is a private firm or non-profit. 33 agencies report both. Median cost per hour $191.16 direct vs $129.73 contracted; median of each agency's contractor/own ratio 0.61. Major breakdowns per 100,000 miles 6.82 vs 4.22 (median ratio 0.75). Major safety events per million miles: medians 2.42 vs 0; the zero mostly reflects small contracted mileage, so it is not used.",
+   "sources": [
+    {
+     "name": "FTA National Transit Database, 2025 Metrics",
+     "url": "https://datahub.transportation.gov/d/ekg5-frzt"
+    },
+    {
+     "name": "NTD 2025 Contractual Relationships (who the contractor is)",
+     "url": "https://datahub.transportation.gov/d/wfxt-cwgv"
+    },
+    {
+     "name": "NTD Breakdowns",
+     "url": "https://datahub.transportation.gov/d/amkt-4ehs"
+    },
+    {
+     "name": "NTD Major Safety and Security Events",
+     "url": "https://datahub.transportation.gov/d/9ivb-8ae9"
+    }
+   ],
+   "confidence": "medium",
+   "prefix": "$",
+   "suffix": ""
+  },
+  {
+   "key": "bus-same-agency-trip",
+   "title": "When one transit agency uses both, who carries a rider for less?",
+   "level": "local",
+   "unit": "per passenger boarding",
+   "better": "lower",
+   "public": {
+    "label": "Its own staff (median)",
+    "value": 12.9,
+    "year": "2025",
+    "n": 33
+   },
+   "private": {
+    "label": "Its contractor (median)",
+    "value": 17.89,
+    "year": "2025",
+    "n": 33
+   },
+   "quality": {
+    "measure": "Riders boarding per bus hour",
+    "public": 15.6,
+    "private": 8.2,
+    "better": "higher",
+    "unit": "boardings per hour"
+   },
+   "winner": "unclear",
+   "summary": "Contracted buses cost about 27% more per rider, but they usually get the quiet routes. So this says more about the routes than who drives them.",
+   "fairness": "Contractors are often given the low-ridership routes, so this mostly measures the routes and not the operator. Read it together with the cost per hour.",
+   "working": "ingest/public_private.py: mode MB, full reporters that are government bodies, at least 5,000 revenue hours, no FTA 'questionable' flag; contracted rows only where every listed seller is a private firm or non-profit. Median cost per boarding $12.90 direct vs $17.89 contracted; median ratio 1.27. Boardings per hour 15.6 vs 8.2 (median ratio 0.43).",
+   "sources": [
+    {
+     "name": "FTA National Transit Database, 2025 Metrics",
+     "url": "https://datahub.transportation.gov/d/ekg5-frzt"
+    },
+    {
+     "name": "NTD 2025 Contractual Relationships (who the contractor is)",
+     "url": "https://datahub.transportation.gov/d/wfxt-cwgv"
+    },
+    {
+     "name": "NTD Breakdowns",
+     "url": "https://datahub.transportation.gov/d/amkt-4ehs"
+    },
+    {
+     "name": "NTD Major Safety and Security Events",
+     "url": "https://datahub.transportation.gov/d/9ivb-8ae9"
+    }
+   ],
+   "confidence": "medium",
+   "prefix": "$",
+   "suffix": ""
+  },
+  {
+   "key": "air-traffic-towers",
+   "title": "Who runs a small airport control tower for less?",
+   "level": "federal",
+   "unit": "per aircraft handled",
+   "better": "lower",
+   "public": {
+    "label": "FAA-staffed tower",
+    "value": 25.87,
+    "year": "FY2015-2018",
+    "n": 103
+   },
+   "private": {
+    "label": "Contract tower",
+    "value": 13.55,
+    "year": "FY2015-2018",
+    "n": 248
+   },
+   "quality": {
+    "measure": "Controller-involved safety events (losses of safe spacing)",
+    "public": 6.47,
+    "private": 1.18,
+    "better": "lower",
+    "unit": "per million aircraft handled"
+   },
+   "winner": "private",
+   "summary": "Contract towers cost at least 47.6% less per aircraft than comparable FAA towers. The Inspector General judged the two safety records similar.",
+   "fairness": "FAA towers handle about twice as much traffic, more passengers and more overnight shifts, sit in pricier areas and train new controllers. Contract towers have smaller crews. The safety events are so rare and partly self-reported that the Inspector General said the gap in them is not meaningful.",
+   "working": "DOT OIG AV2020028 split towers into four matched groups. Figures shown are group 4, the smallest gap: operating cost without overhead $25.87 vs $13.55 per aircraft; 1 - 13.55/25.87 = 47.6%. Other groups: $25.17/$8.90, $33.85/$10.80, $21.95/$11.28. With overhead, group 4: $30.51/$15.94. Safety figures are group 4 (table 6). n = all 103 FAA and 248 contract towers studied.",
+   "sources": [
+    {
+     "name": "DOT Inspector General, Contract Towers Are More Cost Effective Than Comparable FAA Towers (April 2020)",
+     "url": "https://www.oig.dot.gov/sites/default/files/FAA%20Contract%20Tower%20Update%20Final%20Report%5E04-28-2020.pdf"
+    }
+   ],
+   "confidence": "high",
+   "prefix": "$",
+   "suffix": ""
+  },
+  {
+   "key": "federal-prisons",
+   "title": "Who runs a federal prison cheaper and safer: the government or a company?",
+   "level": "federal",
+   "unit": "per inmate per year",
+   "better": "lower",
+   "public": {
+    "label": "Bureau of Prisons low-security prisons",
+    "value": 25251,
+    "year": "FY2014",
+    "n": null
+   },
+   "private": {
+    "label": "Privately run contract prisons",
+    "value": 22159,
+    "year": "FY2014",
+    "n": 14
+   },
+   "quality": {
+    "measure": "Assaults by inmates on staff, average month",
+    "public": 1.6,
+    "private": 4.2,
+    "better": "lower",
+    "unit": "per 10,000 inmates"
+   },
+   "winner": "unclear",
+   "summary": "Contract prisons looked about 12% cheaper on paper but had far more assaults on staff. The Inspector General warned against concluding that they really cost less.",
+   "fairness": "The prisons hold different people (contract prisons mostly held non-citizens) and offer different programs. The Bureau did not get cost breakdowns from the companies. Data are old (2011-2014).",
+   "working": "DOJ OIG 16-06. Per-person yearly cost FY2014 $25,251 vs $22,159; FY2011-14 average $24,426 vs $22,488. Assaults on staff 1.6 vs 4.2 a month; inmate-on-inmate 2.5 vs 3.3. Contract prisons had fewer positive drug tests, fewer sexual misconduct incidents and fewer deaths. The incident comparison used 14 contract and 14 similar Bureau prisons.",
+   "sources": [
+    {
+     "name": "DOJ Inspector General, Review of the BOP's Monitoring of Contract Prisons (Aug 2016)",
+     "url": "https://www.oversight.gov/sites/default/files/oig-reports/e1606.pdf"
+    }
+   ],
+   "confidence": "medium",
+   "prefix": "$",
+   "suffix": ""
+  },
+  {
+   "key": "medicare-spending",
+   "title": "Does Medicare spend less when it pays claims itself or pays a private plan?",
+   "level": "federal",
+   "unit": "spending on similar people (traditional Medicare = 100)",
+   "better": "lower",
+   "public": {
+    "label": "Traditional Medicare",
+    "value": 100,
+    "year": "2026 projection",
+    "n": null
+   },
+   "private": {
+    "label": "Medicare Advantage (private plans)",
+    "value": 114,
+    "year": "2026 projection",
+    "n": null
+   },
+   "quality": null,
+   "winner": "public",
+   "summary": "Medicare is projected to spend 14% more, about $76 billion, on people in private plans than if the same people were in traditional Medicare.",
+   "fairness": "Private plans usually add benefits and cap out-of-pocket costs, so members get something extra. Insurers dispute MedPAC's method, which has to estimate how healthy each group is. MedPAC says current data cannot fairly compare quality.",
+   "working": "MedPAC March 2026, chapter 12: 14% and $76 billion. Of the $76 billion, $57 billion is put down to healthier people choosing private plans ('favorable selection'); heavier diagnosis coding also contributes.",
+   "sources": [
+    {
+     "name": "MedPAC, The Medicare Advantage program: status report (March 2026)",
+     "url": "https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch12_MedPAC_Report_To_Congress_SEC.pdf"
+    }
+   ],
+   "confidence": "high",
+   "prefix": "",
+   "suffix": ""
+  },
+  {
+   "key": "medicare-payment-errors",
+   "title": "Which Medicare makes more payment mistakes: traditional or private plans?",
+   "level": "federal",
+   "unit": "percent of payments judged improper",
+   "better": "lower",
+   "public": {
+    "label": "Traditional Medicare",
+    "value": 6.55,
+    "year": "FY2025",
+    "n": null
+   },
+   "private": {
+    "label": "Medicare Advantage",
+    "value": 6.09,
+    "year": "FY2025",
+    "n": null
+   },
+   "quality": null,
+   "winner": "unclear",
+   "summary": "The two published error rates are close (6.55% and 6.09%), and they check different things, so neither side can be called better.",
+   "fairness": "Traditional Medicare's check reviews medical records behind individual claims. The private-plan check looks only at whether records support the diagnoses that set the plan's monthly payment; it does not check how the plan pays doctors. Improper does not mean fraud: it includes missing paperwork.",
+   "working": "CMS FY2025 fact sheet: traditional Medicare 6.55% ($28.83 billion); Part C 6.09% ($23.67 billion). Prior year 7.66% and 5.61%.",
+   "sources": [
+    {
+     "name": "CMS, Fiscal Year 2025 Improper Payments Fact Sheet",
+     "url": "https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2025-improper-payments-fact-sheet"
+    }
+   ],
+   "confidence": "low",
+   "prefix": "",
+   "suffix": "%"
+  },
+  {
+   "key": "insurance-overhead",
+   "title": "Who spends less on paperwork and overhead: Medicare or private insurers?",
+   "level": "federal",
+   "unit": "percent of spending not going to care",
+   "better": "lower",
+   "public": {
+    "label": "Traditional Medicare (upper estimate)",
+    "value": 3.0,
+    "year": "2025",
+    "n": null
+   },
+   "private": {
+    "label": "Private health insurance",
+    "value": 9.4,
+    "year": "2025",
+    "n": null
+   },
+   "quality": null,
+   "winner": "public",
+   "summary": "Running traditional Medicare takes at most about 3 cents of each dollar, against about 9 cents for private insurance (which includes profit).",
+   "fairness": "Medicare's members are older and have bigger bills, which makes overhead look small as a percentage. Private insurers do some work, such as managing care and networks, that traditional Medicare does less of. Some Medicare collection and oversight costs may sit elsewhere in government. Low overhead is not the same as low error or good value.",
+   "working": "CMS National Health Expenditure tables, 2025. Medicare government administration $15.05 billion; Medicare total $1,218.2 billion less private-plan total $717.2 billion = $501 billion; 15.05/501 = 3.0% (charges all government administration to traditional Medicare, so it is a ceiling). Private insurance non-medical share: $166.4 billion / $1,766.0 billion = 9.4%. The traditional Medicare figure is derived here, not published by CMS.",
+   "sources": [
+    {
+     "name": "CMS National Health Expenditure tables 19 and 25",
+     "url": "https://www.cms.gov/files/zip/nhe-tables.zip"
+    }
+   ],
+   "confidence": "medium",
+   "prefix": "",
+   "suffix": "%"
+  },
+  {
+   "key": "electricity",
+   "title": "Who sells cheaper home electricity: public power or investor-owned companies?",
+   "level": "local",
+   "unit": "cents per kilowatt-hour",
+   "better": "lower",
+   "public": {
+    "label": "Government-owned utility (city, district, state)",
+    "value": 14.49,
+    "year": "2025",
+    "n": 513
+   },
+   "private": {
+    "label": "Investor-owned utility",
+    "value": 17.78,
+    "year": "2025",
+    "n": 141
+   },
+   "quality": {
+    "measure": "Average time a customer is without power, leaving out major storms",
+    "public": 80,
+    "private": 120,
+    "better": "lower",
+    "unit": "minutes per year"
+   },
+   "winner": "public",
+   "summary": "Public utilities charged homes about 19% less and had shorter outages. They were cheaper in 41 of 44 states that have both.",
+   "fairness": "Public utilities often pay no income tax, borrow more cheaply and some get low-cost federal hydropower. Investor-owned firms serve far more and different territory. In states with retail choice their figure covers only customers who buy the whole service from them. Not every small utility reports outages.",
+   "working": "Computed by ingest/public_private.py from EIA-861 2025 final files: residential revenue / sales, bundled service, states and DC. Median same-state ratio public/investor 0.84. Outage minutes weighted by customers: 79.8 vs 119.9 without major events; 180.6 vs 259.9 with them. Member-owned cooperatives (private, non-profit): 14.09 cents, 166 and 358 minutes.",
+   "sources": [
+    {
+     "name": "EIA Form 861 detailed data, 2025",
+     "url": "https://www.eia.gov/electricity/data/eia861/"
+    }
+   ],
+   "confidence": "medium",
+   "prefix": "",
+   "suffix": "¢"
+  }
+ ],
+ "notes": [
+  "'Public' and 'private' here mean who does the work. Who pays is often the government in both cases.",
+  "A winner describes only the headline measure; read the quality measure and the fairness note with it.",
+  "Card fraud vs government improper payments is not compared: improper payments include missing paperwork and underpayments, while card fraud rates count only fraud.",
+  "Space launch is not included: NASA's cost-plus and fixed-price rockets and capsules are both built by private companies and do different jobs, so it compares contract types, not public with private.",
+  "Highway design-build and public-private partnerships are not included: both conventional and alternative projects are built by private firms, and no verified like-for-like national figure was found.",
+  "Mail and parcels, garbage collection, fleets and office space are not included: no solid like-for-like national source was checked.",
+  "Electric utility figures and bus figures are computed from bulk data; the rest are quoted or derived from the named reports.",
+  "Water was left out: the public figure had to be worked out from a summary, not read from the study."
+ ]
+}

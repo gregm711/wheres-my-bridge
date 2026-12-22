@@ -1,0 +1,30 @@
+# dependencies and builds
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets and local config
+.env
+.env.*
+!.env.example
+.envrc
+.vercel/
+*.pem
+*.key
+
+# raw downloads (large, reproducible; exports include fields we don't republish)
+data/raw/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editors, OS, agents
+.DS_Store
+.vscode/
+.idea/
+.claude/
+*.log
