@@ -1,0 +1,171 @@
+{
+ "schools": {
+  "year": 2025,
+  "note": "Spending per student from age 6 to 15, public and private, in US dollars adjusted for local prices. Score is PISA science.",
+  "values": {
+   "AUS": [
+    156234,
+    509
+   ],
+   "AUT": [
+    181484,
+    497
+   ],
+   "BEL": [
+    164139,
+    490
+   ],
+   "CAN": [
+    146057,
+    510
+   ],
+   "CHL": [
+    65374,
+    442
+   ],
+   "CRI": [
+    52376,
+    424
+   ],
+   "CZE": [
+    114858,
+    490
+   ],
+   "DNK": [
+    174606,
+    478
+   ],
+   "EST": [
+    120280,
+    527
+   ],
+   "FIN": [
+    149371,
+    504
+   ],
+   "FRA": [
+    126988,
+    483
+   ],
+   "DEU": [
+    148053,
+    486
+   ],
+   "GRC": [
+    81572,
+    434
+   ],
+   "HUN": [
+    77058,
+    480
+   ],
+   "ISL": [
+    194678,
+    441
+   ],
+   "IRL": [
+    133074,
+    500
+   ],
+   "ISR": [
+    125275,
+    442
+   ],
+   "ITA": [
+    136575,
+    483
+   ],
+   "JPN": [
+    114107,
+    538
+   ],
+   "KOR": [
+    211148,
+    526
+   ],
+   "LVA": [
+    79043,
+    468
+   ],
+   "LTU": [
+    100581,
+    488
+   ],
+   "LUX": [
+    288521,
+    474
+   ],
+   "MEX": [
+    33158,
+    414
+   ],
+   "NLD": [
+    163306,
+    485
+   ],
+   "NZL": [
+    109576,
+    509
+   ],
+   "NOR": [
+    197521,
+    470
+   ],
+   "POL": [
+    108238,
+    495
+   ],
+   "PRT": [
+    122344,
+    482
+   ],
+   "SVK": [
+    93186,
+    475
+   ],
+   "SVN": [
+    133705,
+    484
+   ],
+   "ESP": [
+    116088,
+    477
+   ],
+   "SWE": [
+    157994,
+    485
+   ],
+   "CHE": [
+    234096,
+    501
+   ],
+   "TUR": [
+    38013,
+    494
+   ],
+   "GBR": [
+    154213,
+    511
+   ],
+   "USA": [
+    169717,
+    502
+   ]
+  },
+  "sourceName": "OECD, PISA 2025, Figure I.1.3",
+  "sourceUrl": "https://stat.link/3r8tyd",
+  "scores": {
+   "US": {
+    "science": 502,
+    "reading": 490,
+    "math": 463
+   },
+   "OECD": {
+    "science": 482,
+    "reading": 461,
+    "math": 463
+   }
+  },
+  "scoresUrl": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/executive-summary_3701b0ef.html"
+ }
+}

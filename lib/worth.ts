@@ -1,8 +1,12 @@
+import evidenceRaw from "../data/evidence.json" with { type: "json" };
 import returnsRaw from "../data/returns.json" with { type: "json" };
 import worthRaw from "../data/worth.json" with { type: "json" };
 
 export type Return = { id: string; name: string; area: string; what: string; measure: "mvpf" | "benefit-cost" | "revenue-per-dollar"; value: number | null; low: number | null; high: number | null; paysForItself: boolean; unclear: boolean; year: number | null; sourceName: string; sourceUrl: string; caveat: string };
 type Points = [number, number][];
+type Scores = { science: number; reading: number; math: number };
+/** School spending and test scores, collected by hand from the OECD. */
+export const schools = evidenceRaw.schools as unknown as { year: number; note: string; values: Record<string, [number, number]>; sourceName: string; sourceUrl: string; scores: { US: Scores; OECD: Scores }; scoresUrl: string };
 export const returns = returnsRaw as unknown as Return[];
 export const worth = worthRaw as unknown as { generatedAt: string; budget: Record<string, Points>; countries: Record<string, [string, string]>; oecd: string[]; indicators: Record<string, { name: string; url: string; values: Record<string, Points> }> };
 

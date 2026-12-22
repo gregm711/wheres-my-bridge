@@ -15,6 +15,7 @@ from common import get
 OUT = Path(__file__).resolve().parent.parent / "data" / "worth.json"
 MTS = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9"
 WB = "https://api.worldbank.org/v2"
+PLAIN = {"Korea, Rep.": "South Korea", "Russian Federation": "Russia", "Slovak Republic": "Slovakia", "Turkiye": "Turkey"}
 OECD = ("AUS AUT BEL CAN CHL COL CRI CZE DNK EST FIN FRA DEU GRC HUN ISL IRL ISR ITA JPN KOR LVA LTU LUX MEX NLD NZL NOR "
         "POL PRT SVK SVN ESP SWE CHE TUR GBR USA").split()
 INDICATORS = {
@@ -56,7 +57,7 @@ def countries():
         got = defaultdict(list)
         for r in rows:
             if r["value"] is not None:
-                names[r["countryiso3code"]] = (r["country"]["value"], r["country"]["id"].lower())
+                names[r["countryiso3code"]] = (PLAIN.get(r["country"]["value"], r["country"]["value"]), r["country"]["id"].lower())
                 got[r["countryiso3code"]].append([int(r["date"]), round(r["value"], 3)])
         if len(got) < 30:
             raise RuntimeError(f"{key}: only {len(got)} countries")
