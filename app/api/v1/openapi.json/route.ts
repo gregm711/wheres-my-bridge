@@ -23,6 +23,7 @@ export function GET() {
         responses: { 200: { description: "The project" }, 404: { description: "Not found" } } } },
       "/api/v1/value": { get: { summary: "What governments spend and what they get for it, within groups doing the same job", parameters: [param("league", { enum: valueLeagues.map((l) => l.key) }, "One group only")], responses: { 200: { description: "Ranked governments with every underlying number" }, 400: { description: "Unknown group" } } } },
       "/api/v1/standings": { get: { summary: "Budgets and deadlines kept, by agency or state, within leagues measured the same way", parameters: [param("league", { enum: LEAGUES.map((l) => l.key) }, "One league only")], responses: { 200: { description: "Ranked teams and the league average" }, 400: { description: "Unknown league" } } } },
+      "/api/v1/worth": { get: { summary: "Return per dollar studies, the federal budget by area, and spending and results in other rich countries", responses: { 200: { description: "Everything behind the Worth it page" } } } },
       "/api/v1/public-private": { get: { summary: "The same job done by government and by companies", responses: { 200: { description: "Comparisons with sources" } } } },
       "/api/v1/stats": { get: { summary: "Counts by status, level, state and source", responses: { 200: { description: "Counts" } } } },
     },

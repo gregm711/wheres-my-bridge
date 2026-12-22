@@ -25,9 +25,9 @@ export default async function Home({ searchParams }: Props) {
   return <><Header /><main id="main" className="wrap">
     <div className="hero"><div><h1>How efficiently does government spend?</h1><p>We compare what federal, state and local governments pay with what the job should reasonably cost. See who does the most with the least, down to the single project.</p><Share text="How efficiently does government spend?" url={SITE} /></div>
       <nav className="news" aria-label="Highlights">
+        <Link href="/worth-it"><em>Worth it?</em><b>What do we get back for the money?</b><small>Returns per $1, other countries, and defense</small></Link>
         <Link href="/projects"><em>Projects</em><b>Track {projects.length.toLocaleString("en-US")} big projects</b><small>First price, price now, and when they&rsquo;ll be done</small></Link>
         <Link href="/public-private"><em>Public vs. private</em><b>Does government cost more than business?</b><small>{comparisons.length} jobs both sides do</small></Link>
-        <Link href="/about"><em>How it works</em><b>What counts as reasonable?</b><small>The law, other countries, or the best proof we have</small></Link>
       </nav></div>
     <h2 style={{ fontSize: 34 }}>What $1 buys</h2><p className="sub">$1 means the price was reasonable. The faded part is what was paid on top.</p>
     <ul className="buys">{graded.map((l) => <li key={l.key}><Link className="box" href={`/value/${l.key}`}><Dollar cents={l.cents!} id={l.key} /><span className="big">{cents(l.cents!)}</span><b>{l.title}</b><p className="sub">{l.reasonable} of {l.teams.length} {l.noun} reasonable</p><p style={{ marginTop: 8 }}><Grade cents={l.cents!} /></p></Link></li>)}</ul>

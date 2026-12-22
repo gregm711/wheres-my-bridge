@@ -13,6 +13,7 @@ export default function Page() {
     </tbody></table></div>
     <h2>One project, with its full history</h2><pre>{`GET /api/v1/projects/${ex.id}`}</pre><p><a href={`/api/v1/projects/${ex.id}`}>Try it</a></p>
     <h2>Value for money</h2><pre>GET /api/v1/value?league=state-roads</pre><p>What $1 buys from each government, the price we call reasonable and why, and every underlying number. <a href="/api/v1/value">Try it</a></p>
+    <h2>Worth it?</h2><pre>GET /api/v1/worth</pre><p>Return per $1 studies, the federal budget by area, and other rich countries. <a href="/api/v1/worth">Try it</a></p>
     <h2>Public vs. private</h2><pre>GET /api/v1/public-private</pre><p><a href="/api/v1/public-private">Try it</a></p>
     <h2>Promises kept</h2><pre>GET /api/v1/standings?league=federal-construction</pre><p><a href="/api/v1/standings">Try it</a></p>
     <h2>Totals</h2><pre>GET /api/v1/stats</pre><p><a href="/api/v1/stats">Try it</a></p>

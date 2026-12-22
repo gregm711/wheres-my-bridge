@@ -25,7 +25,7 @@ export function Lines({ title, sub, kind, total, series, start, source, unit = "
   const vals = all.map((p) => p[1]), { ticks, step } = scale(kind === "usd" ? 0 : Math.min(...vals), kind === "pct" ? Math.min(100, Math.max(...vals)) : Math.max(...vals));
   const top = kind === "pct" ? Math.min(100, ticks[ticks.length - 1]) : ticks[ticks.length - 1], low = ticks[0];
   const X = (v: number) => L + ((v - y0) / (y1 - y0 || 1)) * (W - L - R), Y = (v: number) => H - B - ((v - low) / (top - low || 1)) * (H - T - B);
-  const say = (v: number, axis?: boolean) => (kind === "usd" ? `$${axis && step >= 1 ? v.toFixed(0) : v.toFixed(2)}` : `${axis && step >= 1 ? v.toFixed(0) : v.toFixed(1)}${kind === "pct" ? "%" : ""}`) + (axis ? "" : unit);
+  const say = (v: number, axis?: boolean) => (kind === "usd" ? `$${axis && Number.isInteger(step) ? v.toFixed(0) : v.toFixed(2)}` : `${axis && Number.isInteger(step) ? v.toFixed(0) : v.toFixed(1)}${kind === "pct" ? "%" : ""}`) + (axis ? "" : unit);
   // Names sit at each line's last point, nudged apart where lines finish close together.
   const ends = shown.map((s) => ({ s, x: X(s.points[s.points.length - 1][0]), y: Y(s.points[s.points.length - 1][1]) + 5 })).sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) ends[i].y = Math.max(ends[i].y, ends[i - 1].y + 18);
